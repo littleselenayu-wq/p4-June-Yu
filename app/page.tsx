@@ -19,12 +19,12 @@ export default function Home() {
   return (
     <section className="flex flex-col items-center justify-center gap-4 py-8 md:py-10">
       <div className="inline-block max-w-xl text-center justify-center">
-        <span className={title()}>Discount&nbsp;</span>
-        <span className={title({ color: "violet" })}>Time Machine&nbsp;</span>
+        <span className={title()}>CLICK ON&nbsp;</span>
+        <span className={title({ color: "violet" })}>FINALS TAB&nbsp;</span>
         <br />
-        <span className={title()}>Wholesale</span>
+        <span className={title()}>to view final project!</span>
         <div className={subtitle({ class: "mt-4" })}>
-          A project template for YOU to make your own!
+          A simple and interactive website based on Sephora!
         </div>
       </div>
 
